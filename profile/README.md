@@ -78,4 +78,13 @@ Learn Morse code in the browser, on a computer or a phone: the Koch course with 
   </tr>
 </table>
 
+## Support
+
+The programs and the site are free. If they help you on the air, you can support their development:
+
+<p align="center">
+  <a href="https://send.monobank.ua/jar/ANLPzQs7A4"><img alt="monobank jar" src="button-monobank.svg" height="40"></a>&nbsp;
+  <a href="https://paypal.me/PetroUR3PKI"><img alt="PayPal" src="button-paypal.svg" height="40"></a>
+</p>
+
 <p align="center"><br><a href="https://cyberdev.space/en/">cyberdev.space</a> · <a href="https://cyberdev.space/">українською</a><br>73 de UR3PKI 🇺🇦</p>
