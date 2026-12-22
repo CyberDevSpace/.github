@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://cyberdev.space/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
-      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="hero-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="radio-dark.svg">
+      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="radio-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -50,6 +50,22 @@ Wire antennas in the browser: as easy as MMANA, with NEC-2 and a real ground. Te
       <b><a href="https://github.com/CyberDevSpace/nec2-rs">nec2-rs</a></b><br>
       NEC-2 in Rust, checked report by report against nec2c: the engine of the antenna modeler, for your programs too.<br><br>
       <a href="https://crates.io/crates/nec2">crates.io</a> · <a href="https://www.npmjs.com/package/nec2-wasm">npm</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://github.com/CyberDevSpace/wsjtx">WSJT-X for UaHamAward</a></b><br>
+      A modified build of WSJT-X, not an official release: a filter of countries and a link to <a href="https://uahamaward.com">uahamaward.com</a>.<br><br>
+      <a href="https://github.com/CyberDevSpace/wsjtx/releases/latest">Download</a>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/CyberDevSpace/wsjt-z">WSJT-Z for UaHamAward</a></b><br>
+      The same filter and link in a modified build of WSJT-Z, not an official release.<br><br>
+      <a href="https://github.com/CyberDevSpace/wsjt-z/releases/latest">Download</a>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/CyberDevSpace/mfsk-core">mfsk-core</a></b><br>
+      Our fork of the Rust library of FT8, FT4 and other modes that FT Station decodes with.
     </td>
   </tr>
 </table>
