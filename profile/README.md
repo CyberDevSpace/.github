@@ -1,38 +1,57 @@
 <p align="center">
-  <a href="https://cyberdev.space/">
+  <a href="https://cyberdev.space/en/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-      <img alt="CyberDevSpace: ham radio software by UR3PKI, antenna modeling on NEC-2" src="banner-light.svg" width="100%">
+      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="banner-light.svg" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <b>Software for radio amateurs, in Ukrainian and English, by UR3PKI.</b><br>
-  Our own NEC-2 engine, an antenna modeler in the browser, and more than a hundred calculators and trainers on <a href="https://cyberdev.space/">cyberdev.space</a>.
+  <a href="https://cyberdev.space/en/radio/intro/"><img alt="All calculators" src="button-calculators.svg" height="40"></a>&nbsp;
+  <a href="https://cyberdev.space/en/handbook/intro/"><img alt="Radio from scratch" src="button-handbook.svg" height="40"></a>&nbsp;
+  <a href="https://cyberdev.space/en/blog/"><img alt="Read the blog" src="button-blog.svg" height="40"></a>
 </p>
 
-<p align="center">
-  <a href="https://cyberdev.space/radio/antenna-modeler/"><img alt="Use the antenna modeler" src="https://img.shields.io/badge/use-antenna%20modeler-f66151?style=flat-square"></a>
-  <a href="https://cyberdev.space/"><img alt="cyberdev.space" src="https://img.shields.io/badge/site-cyberdev.space-458ee6?style=flat-square"></a>
-  <a href="https://crates.io/crates/nec2"><img alt="nec2 on crates.io" src="https://img.shields.io/crates/v/nec2?style=flat-square&label=crates.io%20nec2"></a>
-  <a href="https://www.npmjs.com/package/nec2-wasm"><img alt="nec2-wasm on npm" src="https://img.shields.io/npm/v/nec2-wasm?style=flat-square&label=npm%20nec2-wasm"></a>
-</p>
+## <img src="ft-station.png" width="30" align="top" alt=""> [FT Station](https://github.com/CyberDevSpace/ft-station)
 
-## Projects
+FT8 and FT4 with a decoder that hears more, on Windows, Linux and macOS: in a window, or on a page in the browser. Nine languages.
 
-| | |
-|---|---|
-| 📡 **[antenna-modeler](https://github.com/CyberDev-space/antenna-modeler)** | Wire antenna modeling in the browser: as easy as MMANA, with the accuracy of NEC-2 and a real ground. Templates cut to resonance at their height, sweeps with a Smith chart, matching, an optimizer, comparison of variants, `.maa` files and a PDF sheet to build from. **[Use it on cyberdev.space](https://cyberdev.space/en/radio/antenna-modeler/)** · [on a page of its own](https://cyberdev-space.github.io/antenna-modeler/) · [the guide](https://cyberdev.space/en/guides/antenna-modeler/) |
-| ⚙️ **[nec2-rs](https://github.com/CyberDev-space/nec2-rs)** | NEC-2, the Numerical Electromagnetics Code for wire antennas, in Rust: a port of the public-domain nec2c, checked against it report by report. A crate (`nec2`), a command line and WebAssembly (`nec2-wasm`), which is what the antenna modeler runs on. |
+<a href="https://github.com/CyberDevSpace/ft-station"><img alt="The window of FT Station: the waterfall, Band Activity and Rx Frequency" src="ft-station-window.png" width="100%"></a>
 
-## On cyberdev.space
+**[Download](https://github.com/CyberDevSpace/ft-station/releases/latest)** · [What it does](https://github.com/CyberDevSpace/ft-station#readme) · [SourceForge](https://sourceforge.net/projects/ft-station/)
 
-- 🧮 **[Tools](https://cyberdev.space/en/radio/intro/)** — more than a hundred calculators for antennas, feed lines, matching, filters, coils and propagation, each with its formulas and a drawing of your dimensions; Morse trainers and a CW decoder; the antenna modeler.
-- 📻 **[Radio from scratch](https://cyberdev.space/en/handbook/intro/)** — a handbook for the first steps in amateur radio: waves, bands, antennas, the feed line and SWR, FT8.
-- 📚 **[Guides](https://cyberdev.space/en/guides/)** — practical guides that answer one question each: how to solder, how to model an antenna.
-- ✍️ **[Blog](https://cyberdev.space/en/blog/)** — notes on radio and on the software behind it.
+## Antenna modeler
 
-Everything is in Ukrainian first, and in English under [/en](https://cyberdev.space/en/).
+Wire antennas in the browser: as easy as MMANA, with NEC-2 and a real ground. Templates, sweeps with a Smith chart, matching, an optimizer and `.maa` files.
 
-<p align="center">73 de UR3PKI 🇺🇦</p>
+<a href="https://cyberdev.space/en/radio/antenna-modeler/"><img alt="The antenna modeler: the wires of a model, its pattern and its results" src="antenna-modeler.png" width="100%"></a>
+
+**[Open it](https://cyberdev.space/en/radio/antenna-modeler/)** · [The guide](https://cyberdev.space/en/guides/antenna-modeler/) · [Source](https://github.com/CyberDevSpace/antenna-modeler)
+
+## More programs
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <p><img src="uaham-bridge.png" width="48" alt=""></p>
+      <b><a href="https://github.com/CyberDevSpace/uaham-bridge">UaHam Bridge</a></b><br>
+      Contacts from WSJT-X, JTDX, WSJT-Z and N1MM+ go to the award log on <a href="https://uahamaward.com">uahamaward.com</a> as you log them.<br><br>
+      <a href="https://github.com/CyberDevSpace/uaham-bridge/releases/latest">Download</a>
+    </td>
+    <td width="33%" valign="top">
+      <p><img src="omnirig-rs.png" width="48" alt=""></p>
+      <b><a href="https://github.com/CyberDevSpace/omnirig-rs">omnirig-rs</a></b><br>
+      A Rust port of OmniRig 1.20 by VE3NEA: transceiver control for the Windows programs that work with OmniRig.<br><br>
+      <a href="https://github.com/CyberDevSpace/omnirig-rs/releases/latest">Download</a>
+    </td>
+    <td width="33%" valign="top">
+      <p><img src="https://cyberdev.space/img/logo-96.webp" width="48" alt=""></p>
+      <b><a href="https://github.com/CyberDevSpace/nec2-rs">nec2-rs</a></b><br>
+      NEC-2 in Rust, checked report by report against nec2c: the engine of the antenna modeler, for your programs too.<br><br>
+      <a href="https://crates.io/crates/nec2">crates.io</a> · <a href="https://www.npmjs.com/package/nec2-wasm">npm</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><br><a href="https://cyberdev.space/en/">cyberdev.space</a> · <a href="https://cyberdev.space/">українською</a><br>73 de UR3PKI 🇺🇦</p>
