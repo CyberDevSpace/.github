@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://cyberdev.space/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="radio-dark.svg">
-      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="radio-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="volyn-dark.svg">
+      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="volyn-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -28,6 +28,14 @@ Wire antennas in the browser: as easy as MMANA, with NEC-2 and a real ground. Te
 <a href="https://cyberdev.space/en/radio/antenna-modeler/"><img alt="The antenna modeler: the wires of a model, its pattern and its results" src="antenna-modeler.png" width="100%"></a>
 
 **[Open it](https://cyberdev.space/en/radio/antenna-modeler/)** · [The guide](https://cyberdev.space/en/guides/antenna-modeler/) · [Source](https://github.com/CyberDevSpace/antenna-modeler)
+
+## Morse code course
+
+Learn Morse code in the browser, on a computer or a phone: the Koch course with Farnsworth spacing, copying by ear, radiograms, sending with an iambic key, words and callsigns. Free, in English and Ukrainian.
+
+<a href="https://cw.cyberdev.space/en/"><img alt="The Morse code course: lesson 1 of 40, the letters K and M, and the map of the course" src="cw.png" width="100%"></a>
+
+**[Start learning](https://cw.cyberdev.space/en/)**
 
 ## More programs
 
