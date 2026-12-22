@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://cyberdev.space/en/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="banner-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+      <img alt="CyberDevSpace, UR3PKI: amateur radio, in the open. Free programs, calculators and a handbook for radio amateurs" src="hero-light.svg" width="100%">
     </picture>
   </a>
 </p>
